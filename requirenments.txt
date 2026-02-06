@@ -1,0 +1,7 @@
+rawpy==0.21.0
+opencv-python==4.13.0.90
+imageio==2.35.1
+bm3d==4.0.1
+scikit-image==0.21.0
+scipy==1.10.1
+colour-science==0.4.1
